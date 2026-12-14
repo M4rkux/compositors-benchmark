@@ -1,0 +1,21 @@
+[VProf] -- Performance report --
+[VProf] Summary of 40316 frames and 122 1-second intervals.  (4649 frames excluded from analysis.)
+[VProf] FPS: Avg=330.1, P1=127.9
+[VProf] 
+[VProf]                       All frames         Active frames       1s max (all)      1s max (active)  
+[VProf]                         Avg    P99        N    Avg    P99      P50    P95        N    P50    P95
+[VProf] -------------------- ------ ------   ------ ------ ------   ------ ------   ------ ------ ------
+[VProf]           FrameTotal   3.03   7.82    40316   3.03   7.82     4.76   8.66      122   4.76   8.66
+[VProf]      LowLatencySleep   1.63   4.99    40316   1.63   4.99     3.37   6.57      122   3.37   6.57
+[VProf]     Client Rendering   0.84   1.73    40316   0.84   1.73     1.85   4.12      122   1.85   4.12
+[VProf]       Frame Boundary   0.61   1.41    40316   0.61   1.41     1.65   3.54      122   1.65   3.54
+[VProf]    Server Simulation   0.19   1.71     7816   0.97   2.04     1.55   2.45      122   1.55   2.45
+[VProf]    Client Simulation   0.18   0.63    40316   0.18   0.63     0.61   0.90      122   0.61   0.90
+[VProf] Present_RenderDevice   0.17   1.31    40316   0.17   1.31     1.15   2.74      122   1.15   2.74
+[VProf]          Server Game   0.15   1.49     7816   0.79   1.79     1.30   2.17      122   1.30   2.17
+[VProf]  ClientSimulateFrame   0.13   0.24    40316   0.13   0.24     0.26   0.46      122   0.26   0.46
+[VProf]         UserCommands   0.05   0.44     7816   0.25   0.56     0.45   0.80      122   0.45   0.80
+[VProf]   ClientSimulateTick   0.04   0.40     7816   0.22   0.47     0.40   0.58      122   0.40   0.58
+[VProf]           Networking   0.03   0.26     7820   0.17   0.33     0.36   0.56      122   0.36   0.56
+[VProf]     Server Animation   0.03   0.24     7816   0.14   0.29     0.24   0.37      122   0.24   0.37
+[VProf]    PanoramaTextPango   0.00   0.00        1   0.17   0.17     0.00   0.00        1   0.17   0.17

@@ -1,0 +1,24 @@
+
+[VProf] -- Performance report --
+[VProf] Summary of 21301 frames and 80 1-second intervals.  (6408 frames excluded from analysis.)
+[VProf] FPS: Avg=266.1, P1=88.6
+[VProf] 
+[VProf]                       All frames         Active frames       1s max (all)      1s max (active)  
+[VProf]                         Avg    P99        N    Avg    P99      P50    P95        N    P50    P95
+[VProf] -------------------- ------ ------   ------ ------ ------   ------ ------   ------ ------ ------
+[VProf]           FrameTotal   3.76  11.28    21301   3.76  11.28     6.65  12.04       80   6.65  12.04
+[VProf]      LowLatencySleep   2.36   7.94    21301   2.36   7.94     5.27  10.49       80   5.27  10.49
+[VProf]     Client Rendering   0.77   1.22    21301   0.77   1.22     1.23   3.73       80   1.23   3.73
+[VProf]       Frame Boundary   0.55   1.00    21301   0.55   1.00     1.00   4.32       80   1.00   4.32
+[VProf]    Server Simulation   0.21   1.42     5124   0.88   1.60     1.24   2.63       80   1.24   2.63
+[VProf]    Client Simulation   0.20   0.72    21301   0.20   0.72     0.58   1.09       80   0.58   1.09
+[VProf]          Server Game   0.17   1.20     5124   0.70   1.33     1.01   1.96       80   1.01   1.96
+[VProf] Present_RenderDevice   0.14   0.86    21301   0.14   0.86     0.10   2.89       80   0.10   2.89
+[VProf]  ClientSimulateFrame   0.14   0.28    21301   0.14   0.28     0.24   0.42       80   0.24   0.42
+[VProf]         UserCommands   0.06   0.45     5124   0.26   0.54     0.44   0.69       80   0.44   0.69
+[VProf]   ClientSimulateTick   0.05   0.45     5124   0.23   0.58     0.36   0.75       80   0.36   0.75
+[VProf]           Networking   0.04   0.28     5127   0.17   0.33     0.33   0.54       80   0.33   0.54
+[VProf]     Server Animation   0.03   0.25     5124   0.14   0.28     0.20   0.35       80   0.20   0.35
+[VProf]                 NPCs   0.03   0.19     5124   0.11   0.22     0.16   0.62       80   0.16   0.62
+[VProf]             Movement   0.03   0.17     5125   0.11   0.20     0.15   0.24       80   0.15   0.24
+[VProf]    PanoramaTextPango   0.00   0.00        1   0.16   0.16     0.00   0.00        1   0.16   0.16
