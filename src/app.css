@@ -1,0 +1,132 @@
+:root {
+	color-scheme: light;
+	--surface-0: #f4f4f1;
+	--surface-1: #ffffff;
+	--surface-2: #fafaf8;
+	--border: #e3e3de;
+	--grid: #ebebe7;
+	--text-primary: #18181a;
+	--text-secondary: #5f5f66;
+	--text-tertiary: #8a8a92;
+	--s-kde: #257de0;
+	--s-cosmic: #f47230;
+	--s-umbriel: #00b894;
+	--shadow: 0 1px 2px rgb(0 0 0 / 0.04), 0 2px 8px rgb(0 0 0 / 0.04);
+	--shadow-lg: 0 8px 28px rgb(0 0 0 / 0.14);
+	--radius: 14px;
+	--font: 'Inter Variable', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+	--mono: ui-monospace, 'JetBrains Mono', 'SF Mono', Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) {
+	:root {
+		color-scheme: dark;
+		--surface-0: #0f0f10;
+		--surface-1: #18181a;
+		--surface-2: #1d1d20;
+		--border: #2b2b30;
+		--grid: #242428;
+		--text-primary: #efeff1;
+		--text-secondary: #a3a3ab;
+		--text-tertiary: #75757e;
+		--s-kde: #338ced;
+		--s-cosmic: #e76624;
+		--s-umbriel: #00a888;
+		--shadow: 0 1px 2px rgb(0 0 0 / 0.3);
+		--shadow-lg: 0 8px 28px rgb(0 0 0 / 0.5);
+	}
+}
+
+* {
+	box-sizing: border-box;
+}
+html {
+	scroll-behavior: smooth;
+	scroll-padding-top: 120px;
+	-webkit-text-size-adjust: 100%;
+}
+body {
+	margin: 0;
+	background: var(--surface-0);
+	color: var(--text-primary);
+	font: 16px/1.6 var(--font);
+	font-feature-settings: 'cv11', 'ss01';
+	-webkit-font-smoothing: antialiased;
+}
+code {
+	font-family: var(--mono);
+	font-size: 0.86em;
+	background: var(--grid);
+	padding: 1px 5px;
+	border-radius: 5px;
+}
+a {
+	color: inherit;
+}
+strong {
+	font-weight: 650;
+}
+
+.sw {
+	width: 10px;
+	height: 10px;
+	border-radius: 3px;
+	display: inline-block;
+	flex: none;
+}
+
+/* Charts */
+.chart {
+	width: 100%;
+	min-width: 0;
+}
+.chart svg {
+	display: block;
+	overflow: visible;
+}
+.chart text {
+	fill: var(--text-primary);
+	font-size: 13px;
+	font-variant-numeric: tabular-nums;
+}
+.chart text.muted {
+	fill: var(--text-tertiary);
+	font-size: 12px;
+}
+.chart text.cat {
+	font-size: 13.5px;
+}
+.chart text.val.small {
+	font-size: 12px;
+}
+.chart text.best {
+	font-weight: 700;
+}
+.chart text.grp {
+	font-size: 12px;
+	font-weight: 650;
+	letter-spacing: 0.06em;
+	text-transform: uppercase;
+	fill: var(--text-secondary);
+}
+.chart .gridline {
+	stroke: var(--grid);
+}
+.chart .axis {
+	stroke: var(--border);
+}
+.chart .sep {
+	stroke: var(--grid);
+	stroke-dasharray: 2 4;
+}
+.chart .hit {
+	fill: transparent;
+}
+.chart .hit:hover {
+	fill: var(--text-primary);
+	fill-opacity: 0.03;
+}
+.empty {
+	color: var(--text-secondary);
+	font-size: 14px;
+	margin: 8px 0;
+}
