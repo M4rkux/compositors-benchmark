@@ -344,16 +344,6 @@
 				</dl>
 			</div>
 		</div>
-		<div class="shots">
-			<figure>
-				<img src={asset('img/settings-video-advanced.png')} alt={t('shotVideo')} loading="lazy" />
-				<figcaption>{t('shotVideo')}</figcaption>
-			</figure>
-			<figure>
-				<img src={asset('img/settings-frame-pacing.png')} alt={t('shotPacing')} loading="lazy" />
-				<figcaption>{t('shotPacing')}</figcaption>
-			</figure>
-		</div>
 	</section>
 
 	<section id="raw">
