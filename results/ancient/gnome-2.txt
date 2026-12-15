@@ -1,0 +1,22 @@
+[VProf] -- Performance report --
+[VProf] Summary of 30353 frames and 88 1-second intervals.  (0 frames excluded from analysis.)
+[VProf] FPS: Avg=341.9, P1=115.9
+[VProf] 
+[VProf]                       All frames         Active frames       1s max (all)      1s max (active)  
+[VProf]                         Avg    P99        N    Avg    P99      P50    P95        N    P50    P95
+[VProf] -------------------- ------ ------   ------ ------ ------   ------ ------   ------ ------ ------
+[VProf]           FrameTotal   2.92   8.63    30353   2.92   8.63     5.76  12.04       88   5.76  12.04
+[VProf]      LowLatencySleep   1.67   6.99    30353   1.67   6.99     4.61   9.65       88   4.61   9.65
+[VProf]     Client Rendering   0.72   1.17    30353   0.72   1.17     1.08   3.76       88   1.08   3.76
+[VProf]       Frame Boundary   0.50   1.03    30353   0.50   1.03     0.88   3.55       88   0.88   3.55
+[VProf]    Client Simulation   0.18   0.60    30353   0.18   0.60     0.59   1.02       88   0.59   1.02
+[VProf]    Server Simulation   0.16   1.49     5682   0.88   1.72     1.20   2.16       88   1.20   2.16
+[VProf] Present_RenderDevice   0.15   0.63    30353   0.15   0.63     0.09   3.12       88   0.09   3.12
+[VProf]  ClientSimulateFrame   0.13   0.28    30353   0.13   0.28     0.24   0.40       88   0.24   0.40
+[VProf]          Server Game   0.13   1.21     5682   0.70   1.34     0.98   1.93       88   0.98   1.93
+[VProf]         UserCommands   0.05   0.47     5682   0.27   0.53     0.36   0.67       88   0.36   0.67
+[VProf]   ClientSimulateTick   0.04   0.41     5682   0.22   0.70     0.39   0.72       88   0.39   0.72
+[VProf]           Networking   0.03   0.28     5685   0.18   0.30     0.31   0.53       88   0.31   0.53
+[VProf]     Server Animation   0.03   0.25     5682   0.14   0.28     0.17   0.34       88   0.17   0.34
+[VProf]                 NPCs   0.02   0.19     5682   0.10   0.22     0.13   0.62       88   0.13   0.62
+[VProf]             Movement   0.02   0.16     5682   0.10   0.20     0.14   0.23       88   0.14   0.23

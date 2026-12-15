@@ -31,12 +31,13 @@ export interface Compositor {
 	version: string;
 }
 
-/** Fixed order = fixed color slot (kde blue, cosmic orange, umbriel aqua, niri violet). */
+/** Fixed order = fixed color slot (kde blue, cosmic orange, umbriel aqua, niri violet, gnome pink). */
 export const COMPOSITORS: Compositor[] = [
 	{ id: 'kde', label: 'KDE Plasma', version: 'KWin 6.8.4' },
 	{ id: 'cosmic', label: 'COSMIC', version: 'cosmic-comp 1.12.0' },
 	{ id: 'umbriel', label: 'Umbriel', version: 'umbriel-git 0.1.0.r1718' },
-	{ id: 'niri', label: 'niri', version: 'niri 26.04' }
+	{ id: 'niri', label: 'niri', version: 'niri 26.04' },
+	{ id: 'gnome', label: 'GNOME', version: 'GNOME Shell 51.2 (Mutter 51.2)' }
 ];
 
 /** Map folder -> display name, in display order. Unknown folders show their folder name. */

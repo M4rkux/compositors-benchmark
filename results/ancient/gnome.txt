@@ -1,0 +1,22 @@
+[VProf] -- Performance report --
+[VProf] Summary of 21882 frames and 79 1-second intervals.  (7313 frames excluded from analysis.)
+[VProf] FPS: Avg=276.5, P1=98.2
+[VProf] 
+[VProf]                       All frames         Active frames       1s max (all)      1s max (active)  
+[VProf]                         Avg    P99        N    Avg    P99      P50    P95        N    P50    P95
+[VProf] -------------------- ------ ------   ------ ------ ------   ------ ------   ------ ------ ------
+[VProf]           FrameTotal   3.62  10.18    21882   3.62  10.18     6.45  11.58       79   6.45  11.58
+[VProf]      LowLatencySleep   2.25   7.28    21882   2.25   7.28     5.21   9.61       79   5.21   9.61
+[VProf]     Client Rendering   0.74   1.24    21882   0.74   1.24     1.12   3.62       79   1.12   3.62
+[VProf]       Frame Boundary   0.52   0.95    21882   0.52   0.95     0.89   3.27       79   0.89   3.27
+[VProf]    Server Simulation   0.21   1.62     5065   0.90   1.79     1.23   2.20       79   1.23   2.20
+[VProf]    Client Simulation   0.20   0.69    21882   0.20   0.69     0.57   1.01       79   0.57   1.01
+[VProf]          Server Game   0.17   1.30     5065   0.73   1.49     1.01   2.02       79   1.01   2.02
+[VProf]  ClientSimulateFrame   0.14   0.25    21882   0.14   0.25     0.24   0.37       79   0.24   0.37
+[VProf] Present_RenderDevice   0.11   0.73    21882   0.11   0.73     0.07   2.06       79   0.07   2.06
+[VProf]         UserCommands   0.06   0.48     5065   0.27   0.53     0.37   0.77       79   0.37   0.77
+[VProf]   ClientSimulateTick   0.05   0.43     5065   0.23   0.60     0.36   0.62       79   0.36   0.62
+[VProf]           Networking   0.04   0.29     5067   0.17   0.40     0.32   0.60       79   0.32   0.60
+[VProf]     Server Animation   0.03   0.26     5065   0.14   0.31     0.19   0.34       79   0.19   0.34
+[VProf]                 NPCs   0.03   0.19     5065   0.11   0.22     0.15   0.66       79   0.15   0.66
+[VProf]             Movement   0.02   0.18     5065   0.11   0.22     0.15   0.25       79   0.15   0.25

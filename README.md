@@ -1,6 +1,6 @@
 # Compositors benchmark: CS2 on Linux
 
-Counter-Strike 2 performance under four Wayland compositors (KDE Plasma, COSMIC, Umbriel and niri) on the same machine and settings, measured with CS2's built-in VProf performance report. The page is available in Portuguese (default) and English: it follows the browser language, and the PT/EN switch remembers your choice.
+Counter-Strike 2 performance under five Wayland compositors (KDE Plasma, COSMIC, Umbriel, niri and GNOME) on the same machine and settings, measured with CS2's built-in VProf performance report. The page is available in Portuguese (default) and English: it follows the browser language, and the PT/EN switch remembers your choice.
 
 **View the results:** https://m4rkux.github.io/compositors-benchmark/
 
