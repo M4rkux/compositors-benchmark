@@ -164,7 +164,7 @@
 			<ul>
 				<li><i class="sw" style:background={color('umbriel')}></i><span>{@html t('summary1')}</span></li>
 				<li><i class="dot"></i><span>{@html t('summary2')}</span></li>
-				<li><i class="sw" style:background={color('kde')}></i><span>{@html t('summary3')}</span></li>
+				<li><i class="sw" style:background={color('niri')}></i><span>{@html t('summary3')}</span></li>
 			</ul>
 		</div>
 	</section>

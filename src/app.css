@@ -11,6 +11,7 @@
 	--s-kde: #257de0;
 	--s-cosmic: #f47230;
 	--s-umbriel: #00b894;
+	--s-niri: #9b5de5;
 	--shadow: 0 1px 2px rgb(0 0 0 / 0.04), 0 2px 8px rgb(0 0 0 / 0.04);
 	--shadow-lg: 0 8px 28px rgb(0 0 0 / 0.14);
 	--radius: 14px;
@@ -31,6 +32,7 @@
 		--s-kde: #338ced;
 		--s-cosmic: #e76624;
 		--s-umbriel: #00a888;
+		--s-niri: #a66ff0;
 		--shadow: 0 1px 2px rgb(0 0 0 / 0.3);
 		--shadow-lg: 0 8px 28px rgb(0 0 0 / 0.5);
 	}

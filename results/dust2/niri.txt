@@ -1,0 +1,20 @@
+[VProf] -- Performance report --
+[VProf] Summary of 37745 frames and 120 1-second intervals.  (6371 frames excluded from analysis.)
+[VProf] FPS: Avg=314.9, P1=133.0
+[VProf] 
+[VProf]                       All frames         Active frames       1s max (all)      1s max (active)  
+[VProf]                         Avg    P99        N    Avg    P99      P50    P95        N    P50    P95
+[VProf] -------------------- ------ ------   ------ ------ ------   ------ ------   ------ ------ ------
+[VProf]           FrameTotal   3.18   7.52    37745   3.18   7.52     4.47   7.91      120   4.47   7.91
+[VProf]      LowLatencySleep   1.81   5.86    37745   1.81   5.86     3.11   5.91      120   3.11   5.91
+[VProf]     Client Rendering   0.81   1.68    37745   0.81   1.68     1.20   2.61      120   1.20   2.61
+[VProf]       Frame Boundary   0.59   1.26    37745   0.59   1.26     0.99   2.39      120   0.99   2.39
+[VProf]    Client Simulation   0.18   0.60    37745   0.18   0.60     0.55   0.82      120   0.55   0.82
+[VProf]    Server Simulation   0.17   1.54     7672   0.86   1.71     1.27   2.17      120   1.27   2.17
+[VProf]          Server Game   0.14   1.22     7672   0.69   1.42     1.02   1.83      120   1.02   1.83
+[VProf]  ClientSimulateFrame   0.14   0.25    37745   0.14   0.25     0.23   0.31      120   0.23   0.31
+[VProf] Present_RenderDevice   0.13   1.10    37745   0.13   1.10     0.20   1.93      120   0.20   1.93
+[VProf]         UserCommands   0.05   0.43     7672   0.22   0.52     0.34   0.61      120   0.34   0.61
+[VProf]   ClientSimulateTick   0.04   0.37     7672   0.21   0.42     0.36   0.56      120   0.36   0.56
+[VProf]           Networking   0.03   0.27     7676   0.17   0.31     0.33   0.56      120   0.33   0.56
+[VProf]     Server Animation   0.03   0.23     7672   0.12   0.26     0.19   0.30      120   0.19   0.30
