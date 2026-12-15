@@ -891,26 +891,6 @@
 		color: var(--text-secondary);
 		padding-right: 12px;
 	}
-	.shots {
-		display: grid;
-		grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr));
-		gap: 18px;
-		margin-top: 18px;
-	}
-	figure {
-		margin: 0;
-	}
-	.shots img {
-		width: 100%;
-		display: block;
-		border-radius: var(--radius);
-		border: 1px solid var(--border);
-	}
-	figcaption {
-		font-size: 13px;
-		color: var(--text-secondary);
-		margin-top: 6px;
-	}
 
 	/* Raw tables */
 	.raw details + details {
